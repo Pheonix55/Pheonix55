@@ -1,15 +1,15 @@
 {
   "profile": {
-    "name": "Your Name",
-    "title": "Software Engineer & Architect",
-    "eyebrow": "SOFTWARE ENGINEERING",
-    "tagline": "Reliable software. Thoughtful architecture. Long-term value.",
-    "specialties": "APPLICATIONS  /  APIs  /  DATABASES  /  INFRASTRUCTURE"
+    "name": "Muhammad Ali",
+    "title": "Full-Stack Laravel Developer",
+    "eyebrow": "PHOENIX  /  PAKISTAN",
+    "tagline": "Let's create something amazing together!",
+    "specialties": "LARAVEL  /  LIVEWIRE  /  REST APIs  /  REAL-TIME APPS"
   },
   "stack": [
-    {"label": "APPLICATIONS", "line1": "PHP / JavaScript / Python", "line2": ""},
-    {"label": "DATA & INTEGRATIONS", "line1": "MySQL / Redis", "line2": "REST APIs"},
-    {"label": "INFRASTRUCTURE", "line1": "Linux / Docker / Nginx", "line2": "Git"}
+    {"label": "BACKEND", "line1": "PHP / Laravel / Livewire", "line2": "REST APIs / Reverb"},
+    {"label": "FRONTEND", "line1": "JavaScript / React / Vue", "line2": "Blade / HTML / CSS"},
+    {"label": "DATA & TOOLS", "line1": "MySQL / Mapbox GL JS", "line2": "Git / GitHub"}
   ],
-  "include_private": false
+  "include_private": true
 }
