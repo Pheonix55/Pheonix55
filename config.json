@@ -1,0 +1,15 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "title": "Software Engineer & Architect",
+    "eyebrow": "SOFTWARE ENGINEERING",
+    "tagline": "Reliable software. Thoughtful architecture. Long-term value.",
+    "specialties": "APPLICATIONS  /  APIs  /  DATABASES  /  INFRASTRUCTURE"
+  },
+  "stack": [
+    {"label": "APPLICATIONS", "line1": "PHP / JavaScript / Python", "line2": ""},
+    {"label": "DATA & INTEGRATIONS", "line1": "MySQL / Redis", "line2": "REST APIs"},
+    {"label": "INFRASTRUCTURE", "line1": "Linux / Docker / Nginx", "line2": "Git"}
+  ],
+  "include_private": false
+}

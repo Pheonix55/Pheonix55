@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-label="Technology stack">
+<rect x="1" y="1" width="958" height="154" rx="8" fill="#ffffff" stroke="#d2d8dc"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#203B4E"><rect x="28" y="24" width="24" height="3" fill="#07BAB9"/><text x="28" y="48" font-size="21" font-weight="600">Technology &amp; infrastructure</text>
+<path d="M322 68V132 M630 68V132" stroke="#d2d8dc"/>
+<g font-size="12" fill="#506574"><text x="28" y="80">{{GROUP1}}</text><text x="345" y="80">{{GROUP2}}</text><text x="653" y="80">{{GROUP3}}</text></g>
+<g font-size="16"><text x="28" y="105">{{LINE1A}}</text><text x="345" y="105">{{LINE2A}}</text><text x="345" y="128">{{LINE2B}}</text><text x="653" y="105">{{LINE3A}}</text><text x="653" y="128">{{LINE3B}}</text><text x="28" y="128">{{LINE1B}}</text></g></g></svg>

@@ -1,0 +1,45 @@
+name: Update profile metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+jobs:
+  metrics:
+    if: >-
+      github.ref_type == 'branch' &&
+      github.ref_name == github.event.repository.default_branch &&
+      github.event.repository.owner.type == 'User' &&
+      github.event.repository.private == false &&
+      github.event.repository.name == github.repository_owner
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test generator
+        run: python3 -m unittest discover -s tests -v
+      - name: Generate SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_METRICS_TOKEN: ${{ secrets.PROFILE_METRICS_TOKEN }}
+        run: python3 scripts/update_metrics.py
+      - name: Commit updated graphics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/banner-light.svg assets/banner-dark.svg assets/stack-light.svg assets/stack-dark.svg assets/activity-light.svg assets/activity-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh profile graphics'
+          auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" git push origin "HEAD:$GITHUB_REF"
