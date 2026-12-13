@@ -12,6 +12,8 @@ Hi, I'm Muhammad Ali, a full-stack developer from Pakistan. I build web applicat
 
 Let's create something amazing together!
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-laravel-dev)
+
 ## Engineering activity
 
 <p align="center">
